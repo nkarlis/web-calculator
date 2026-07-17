@@ -1,0 +1,42 @@
+.theme-toggle {
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 14px;
+  white-space: nowrap;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: var(--classic-radius-xs);
+  border: none;
+  color: var(--classic-text-bright);
+  background-color: var(--classic-btn-number);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.theme-toggle:hover {
+  background-color: var(--classic-btn-number-hover);
+}
+
+.theme-toggle:active {
+  transform: scale(0.97);
+}
+
+body.theme-neo-brutalism .theme-toggle,
+.theme-toggle.theme-toggle--neo {
+  border-radius: 0;
+  border: 2px solid #000;
+  color: #000;
+  background-color: #ffd93d;
+  box-shadow: 4px 4px 0 #000;
+}
+
+body.theme-neo-brutalism .theme-toggle:hover,
+.theme-toggle.theme-toggle--neo:hover {
+  background-color: #ffc107;
+}
+
+body.theme-neo-brutalism .theme-toggle:active,
+.theme-toggle.theme-toggle--neo:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}

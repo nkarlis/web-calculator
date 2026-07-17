@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from "react";
+import { useRef, useEffect } from "react";
 import "./Screen.css";
 
 const Screen = ({ value }) => {
@@ -7,8 +7,9 @@ const Screen = ({ value }) => {
   useEffect(() => {
     const adjustFontSize = () => {
       const element = textRef.current;
-      let fontSize = 70;
+      if (!element) return;
 
+      let fontSize = 70;
       element.style.fontSize = `${fontSize}px`;
 
       while (element.scrollWidth > element.clientWidth && fontSize > 1) {
@@ -22,7 +23,7 @@ const Screen = ({ value }) => {
 
   return (
     <div className="screen">
-      <p className="responsive-text" ref={textRef}>
+      <p className="screen-value responsive-text" ref={textRef}>
         {value}
       </p>
     </div>

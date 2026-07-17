@@ -1,16 +1,78 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat&display=swap");
 
+:root {
+  --classic-bg-deep: #0f172a;
+  --classic-bg-mid: #1e293b;
+  --classic-bg-light: #334155;
+  --classic-surface: #1e293b;
+  --classic-surface-inset: #0f172a;
+  --classic-text: #f1f5f9;
+  --classic-text-bright: #f8fafc;
+  --classic-text-muted: #94a3b8;
+  --classic-text-subtle: #cbd5e1;
+  --classic-text-dim: #64748b;
+  --classic-border: #334155;
+  --classic-border-subtle: rgba(255, 255, 255, 0.06);
+  --classic-accent: #0ea5e9;
+  --classic-accent-hover: #0284c7;
+  --classic-accent-light: #38bdf8;
+  --classic-success: #10b981;
+  --classic-success-hover: #059669;
+  --classic-warning: #f59e0b;
+  --classic-danger: #f87171;
+  --classic-btn-number: #334155;
+  --classic-btn-number-hover: #475569;
+  --classic-btn-function: #475569;
+  --classic-btn-function-hover: #64748b;
+  --classic-radius-lg: 16px;
+  --classic-radius-md: 12px;
+  --classic-radius-sm: 10px;
+  --classic-radius-xs: 8px;
+  --classic-card-width: 340px;
+  --classic-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+  --classic-focus-ring: #38bdf8;
+}
+
 * {
   margin: 0;
   padding: 0;
   font-family: "Montserrat", sans-serif;
 }
 
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--classic-focus-ring);
+  outline-offset: 2px;
+}
+
+body.theme-neo-brutalism :focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
 body {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  background-color: #fbb034;
-  background-image: linear-gradient(315deg, #fbb034 0%, #ffdd00 74%);
+  background-color: var(--classic-bg-deep);
+  background-image: linear-gradient(
+    145deg,
+    var(--classic-bg-deep) 0%,
+    var(--classic-bg-mid) 45%,
+    var(--classic-bg-light) 100%
+  );
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
 }

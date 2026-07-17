@@ -1,0 +1,48 @@
+button {
+  border: none;
+  font-size: 24px;
+  color: #f8fafc;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 12px;
+  outline: none;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.number {
+  background-color: #334155;
+}
+
+.number:hover {
+  background-color: #475569;
+}
+
+.operator {
+  background-color: #0ea5e9;
+}
+
+.operator:hover {
+  background-color: #0284c7;
+}
+
+.function {
+  background-color: #475569;
+  color: #e2e8f0;
+}
+
+.function:hover {
+  background-color: #64748b;
+}
+
+.equals {
+  grid-column: 3 / 5;
+  background-color: #10b981;
+}
+
+.equals:hover {
+  background-color: #059669;
+}

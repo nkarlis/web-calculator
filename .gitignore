@@ -2,4 +2,13 @@
 /node_modules
 
 # production
+/dist
 /build
+backend/target/
+screenshots/
+
+# environment
+.env
+
+# macOS
+.DS_Store

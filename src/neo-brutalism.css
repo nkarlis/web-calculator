@@ -1,0 +1,95 @@
+/*
+ * Neobrutalism theme — active when body has class theme-neo-brutalism.
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap");
+
+body.theme-neo-brutalism {
+  --neo-black: #000000;
+  --neo-border: 3px solid var(--neo-black);
+  --neo-shadow-sm: 3px 3px 0 var(--neo-black);
+  --neo-bg: #ffee00;
+  --neo-card: #fffdf5;
+  --neo-screen: #7bf1a8;
+  --neo-number: #ffffff;
+  --neo-operator: #ff6b6b;
+  --neo-function: #ffd93d;
+  --neo-equals: #4d96ff;
+
+  background-color: var(--neo-bg);
+  background-image: none;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body.theme-neo-brutalism .wrapper {
+  border-radius: 0;
+  background: var(--neo-card);
+  background-image: none;
+  border: var(--neo-border);
+  box-shadow: 8px 8px 0 var(--neo-black);
+  padding: 12px;
+}
+
+body.theme-neo-brutalism .screen {
+  border-radius: 0;
+  background-color: var(--neo-screen);
+  color: var(--neo-black);
+  border: var(--neo-border);
+  box-shadow: var(--neo-shadow-sm);
+  margin-bottom: 12px;
+}
+
+body.theme-neo-brutalism .buttonBox {
+  grid-gap: 12px;
+}
+
+body.theme-neo-brutalism button {
+  border: var(--neo-border);
+  border-radius: 0;
+  color: var(--neo-black);
+  box-shadow: var(--neo-shadow-sm);
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+body.theme-neo-brutalism button:hover {
+  filter: brightness(0.97);
+}
+
+body.theme-neo-brutalism button:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+body.theme-neo-brutalism .number {
+  background-color: var(--neo-number);
+}
+
+body.theme-neo-brutalism .number:hover {
+  background-color: #f5f5f5;
+}
+
+body.theme-neo-brutalism .operator {
+  background-color: var(--neo-operator);
+}
+
+body.theme-neo-brutalism .operator:hover {
+  background-color: #ff5252;
+}
+
+body.theme-neo-brutalism .function {
+  background-color: var(--neo-function);
+  color: var(--neo-black);
+}
+
+body.theme-neo-brutalism .function:hover {
+  background-color: #ffc107;
+}
+
+body.theme-neo-brutalism .equals {
+  background-color: var(--neo-equals);
+  color: var(--neo-black);
+}
+
+body.theme-neo-brutalism .equals:hover {
+  background-color: #3d85e8;
+}
